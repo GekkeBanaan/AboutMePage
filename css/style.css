@@ -224,6 +224,21 @@ section p {
 }
 
 .social-button {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.social-icon {
+    position: absolute;
+    left: 15px;
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
+
+.social-button {
     text-align: center;
     text-decoration: none;
     color: var(--banner-text-color);
@@ -276,7 +291,7 @@ section p {
 }
 
 #github {
-
+    
 }
 
 @media (max-width: 500px) {
