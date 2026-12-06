@@ -90,10 +90,7 @@ body {
 
 .profile-info {
     position: absolute;
-    top: 0;
-    right: 0;
-    bottom: 0;
-    left: 0;
+    inset: 0;
 
     display: flex;
     flex-direction: column;
@@ -104,8 +101,8 @@ body {
     text-align: center;
     z-index: 2;
 
-    mix-blend-mode:hard-light;
-    white-space: nowrap;
+    mix-blend-mode: hard-light;
+
 }
 .profile-info h1 {
     margin-bottom: 0px;
@@ -313,16 +310,34 @@ footer {
 
 /* MOBILE */
 @media (max-width: 500px) {
-    .banner {
-        height: 180px;
-    }
 
     nav {
         gap: 18px;
         flex-wrap: wrap;
     }
 
+    .profile-info {
+        white-space: normal;
+    }
+
+    .profile-info #ageText {
+        width: 100%;
+        max-width: 100%;
+        white-space: normal;
+        overflow-wrap: break-word;
+        padding: 0 10px;
+        line-height: 1.3;
+    }
+
     main {
         padding: 0 20px;
     }
 }
+
+.age:hover {
+    cursor: pointer;
+}
+
+
+
+
